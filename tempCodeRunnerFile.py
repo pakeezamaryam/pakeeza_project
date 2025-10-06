@@ -1,0 +1,1 @@
+output_text=scrolledtext.ScrolledText(root,width=70, height=15)
